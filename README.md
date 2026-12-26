@@ -1,30 +1,55 @@
-<h1 align="center">Hey, I'm Armin  👋 </h1>
+
+<h1 align="center">Hey, I'm Armin 👋</h1>
 
 <p align="center">
-  <strong>Cybersecurity Specialist </strong> @ Borna Network Managers<br>
-  Blue Team by day · Red Team by night
+  <strong>Cybersecurity Specialist & Computer Engineering Graduate</strong><br>
+  Engineer by education · Defender by profession · Curious by nature
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-* 🛡️ Cybersecurity Specialist focused on **defensive security**
-* 🔍 Learning **Web Application Security  & Penetration Testing**
-* 🚩 Practicing with **CTFs, PortSwigger & OverTheWire**
-* 📝 Sharing my **security write-ups** and learning journey
-* 🎮 Gamer & occasional wizard 🧙
+- 🛡️ Working in enterprise security and information technology
+- 🌐 Interested in networking, secure systems & IT infrastructure
+- 🔐 Exploring applied cryptography and post-quantum security
+- 🔬 Curious about how quantum computing will shape the future of information technology
+- 🔍 Learning web application security through hands-on labs
+- 📝 Documenting my experiments, projects & learning journey
+- 🎮 Gamer & occasional wizard 🧙
 
-### 🛠️ Currently Learning
+### 🚀 What I'm Exploring
 
-**Burp Suite · Web Security · CTFs · Penetration Testing**
+- Post-Quantum Cryptography (PQC)
+- Quantum Computing Fundamentals
+- Cryptographic Agility
+- Secure Network Architecture
+- Enterprise Information Systems
 
-### 📫 Connect
+### 🛠️ My Technical Playground
+
+**Python · Linux · Networking · Enterprise Security · Cryptography**
+
+I enjoy experimenting with technology, understanding how things work, and exploring how they can be improved.
+
+### 📂 Projects & Experiments
+
+My repositories include projects related to:
+
+- Quantum computing and post-quantum cryptography
+- Computer engineering and mechanical engineering
+- Enterprise security and technical labs
+- Web security training and educational write-ups
+
+### 📫 Let's Connect
 
 * 💼 <a href="https://www.linkedin.com/in/armin-hamidinasab-348a60263/">LinkedIn</a>
 * 📧 <code>[arminindeutschland@gmail.com](mailto:arminindeutschland@gmail.com)</code>
 * 📧 <code>[arminhamid79@gmail.com](mailto:arminhamid79@gmail.com)</code>
 
+---
+
 <p align="center">
-  <i>Always learning.</i>
+  <i>Always learning. Always experimenting. Occasionally casting spells. 🧙</i>
 </p>
+
