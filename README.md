@@ -26,7 +26,7 @@
 - Secure Network Architecture
 - Enterprise Information Systems
 
-### 🛠️ My Technical Playground
+### 🛠️ My Technical Playground 
 
 **Python · Linux · Networking · Enterprise Security · Cryptography**
 
