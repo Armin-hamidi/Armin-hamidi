@@ -10,7 +10,7 @@
 
 ### 👨‍💻 About Me
 
-- 🛡️ Working in enterprise security and information technology
+- 🛡️ Working in enterprise security and information technology  
 - 🌐 Interested in networking, secure systems & IT infrastructure
 - 🔐 Exploring applied cryptography and post-quantum security
 - 🔬 Curious about how quantum computing will shape the future of information technology
